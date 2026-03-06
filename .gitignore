@@ -1,0 +1,29 @@
+# Virtual environment
+yoloenv/
+venv/
+env/
+.venv/
+
+# Downloaded/processed data
+input_files/
+output_images/
+downloaded_images/
+segregated/
+
+# Generated files
+failed_urls.txt
+skipped_urls.txt
+rotation_report.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
